@@ -46,3 +46,4 @@ Some buildings and cars: KayKit City Builder Bits (CC0)
 Other car models and the cone texture: third-party asset packs ("Stylized Vehicles", "Textures")
 Developed as a beta project by cloupro.
 This project was created as a joke.
+There are cheat codes in the game, but I won't tell you them)
